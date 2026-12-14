@@ -1,0 +1,80 @@
+Principles of Operations Research: with Applications to Managerial Decisions
+
+By Harvey M. Wagner
+
+
+Contents
+
+Preface
+
+1. The Art and Science of Executive Decisions
+
+2. Formulation of Linear Optimization Models
+
+3. Algebraic and Geometric Representations of Linear Optimization Models
+
+4. Simplex Method Solution
+
+5. Sensitivity Testing and Duality
+
+6. Transportation Problem
+
+7. Shortest-route and Other Network Models
+
+8. Introduce to Dynamic Optimization Models
+
+9. Dynamic Optimization of Inventory Scheduling
+
+10. Other Examples of Dynamic Programming
+
+11. Decision-making Over an Unbounded Horizon
+
+12. Optimization Methods for an Unbounded Horizon
+
+13. Integer Programming and Combinatorial Models
+
+14. Optimization with a Nonlinear Objective Function
+
+15. Advanced Techniques in Nonlinear Programming
+
+16. Introduction to Stochastic Programming Models
+
+17. Probabilistic Dynamic Programming Models
+
+18. Dynamic Programming in Markov Chains
+
+19. Probabilistic Inventory Models
+
+20. Waiting Line Models
+
+21. Computer Simulation of Management Systems
+
+22. Implementation of Operations Research
+
+I. Advanced Topics in Network Algorithms
+
+II. Advanced Techniques for Waiting Line Models
+
+III. Table - Probability of a Busy Period
+
+
+Preface
+
+Principal Objectives
+
+Coverage and Emphasis
+
+Mathematics Prerequisites
+
+Suggestions to Students
+
+Suggestions to Instructors
+
+Exhibit A. Organization of Chapters
+
+Exhibit B. Chapter Prerequisites
+
+Acknowledgments
+
+
+
